@@ -1,15 +1,15 @@
-# 🚀 Skill Over Degree
+# 🏙️ NeoCity 2050 — Future Smart City
 
-<h2 align="center">⚡ Skills Are Power, Not Degrees</h2>
+<h2 align="center">🌆 The City of Tomorrow Is Here</h2>
 
 <p align="center">
-  A bold, modern and responsive website that shows why skills matter more than certificates in today's job market, built with HTML5, CSS3 and JavaScript.
+  A futuristic and responsive concept website for a fully integrated smart city that combines AI, IoT and green energy, built with HTML5, CSS3 and JavaScript.
 </p>
 
 <p align="center">
-  <a href="https://mahamuda87-wdd.github.io/Skill-over-degree/">🌐 Live Demo</a>
+  <a href="https://mahamuda87-wdd.github.io/Future-Smart-City/">🌐 Live Demo</a>
   &nbsp; • &nbsp;
-  <a href="https://github.com/mahamuda87-wdd/Skill-over-degree">📂 GitHub Repository</a>
+  <a href="https://github.com/mahamuda87-wdd/Future-Smart-City">📂 GitHub Repository</a>
 </p>
 
 ---
@@ -17,12 +17,12 @@
 ## 🌐 Live Demo
 
 🔗 **Live Website:**
-https://mahamuda87-wdd.github.io/Skill-over-degree/
+https://mahamuda87-wdd.github.io/Future-Smart-City/
 
 ## 📂 Repository
 
 🔗 **GitHub Repository:**
-https://github.com/mahamuda87-wdd/Skill-over-degree
+https://github.com/mahamuda87-wdd/Future-Smart-City
 
 ---
 
@@ -30,19 +30,21 @@ https://github.com/mahamuda87-wdd/Skill-over-degree
 
 > Replace the link below with your own screenshot (upload an image to the `assets` folder, or paste a GitHub `user-attachments` link).
 
-<img width="1920" height="7097" alt="image" src="https://github.com/user-attachments/assets/bbb51527-d730-40f0-ae1b-55231885954d" />
+<img width="1920" height="7097" alt="image" src="https://github.com/user-attachments/assets/e00d2d1e-361d-495b-90a6-9e4f9e800a37" />
 
 ## ✨ Features
 
-* 🌑 Stylish dark theme with neon lime and orange accents
+* 🌌 Sleek futuristic dark theme with cyan and purple accents
 * 📱 Fully responsive and mobile-friendly layout
 * 🔢 Animated statistics counters in the hero section
-* ⚠️ Six reasons why the degree-centered system is failing
-* 🎯 Eight in-demand skills with demand-level badges
-* ⚖️ Side-by-side "Degree vs Skill" comparison
-* 🌟 Success story testimonials slider
-* 🗺️ 12-month roadmap to success without a degree
-* 📧 Email subscription form with success message
+* 🎞️ Scrolling technology ticker (AI, IoT, Blockchain and more)
+* ⚡ Six core smart city feature cards
+* 🌱 Vision section with four key concepts
+* 📊 Live-style statistics: sensors, clean energy, districts and carbon emissions
+* 🗺️ Five-phase development roadmap timeline with progress indicator
+* 🖼️ Concept gallery with a modern image grid
+* 💬 Expert testimonials from urban planners and technologists
+* 📝 Contact form with role selection and success message
 * 🧭 Smooth-scroll navigation with a mobile menu
 * ✨ Modern animations and hover effects
 * ⚡ Lightweight, fast and beginner-friendly frontend project
@@ -51,24 +53,24 @@ https://github.com/mahamuda87-wdd/Skill-over-degree
 
 ## 🛠️ Technologies Used
 
-| Technology   | Purpose                                      |
-| ------------ | -------------------------------------------- |
-| HTML5        | Website structure                            |
-| CSS3         | Styling, animation and responsive layout     |
-| JavaScript   | Counters, slider, navigation and form actions|
-| Git          | Version control                              |
-| GitHub       | Code hosting                                 |
-| GitHub Pages | Live deployment                              |
+| Technology   | Purpose                                       |
+| ------------ | --------------------------------------------- |
+| HTML5        | Website structure                             |
+| CSS3         | Styling, animation and responsive layout      |
+| JavaScript   | Counters, navigation and form interactions    |
+| Git          | Version control                               |
+| GitHub       | Code hosting                                  |
+| GitHub Pages | Live deployment                               |
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-Skill-over-degree/
+Future-Smart-City/
 │
 ├── assets/
-│   └── skill-over-degree.png
+│   └── future-smart-city.png
 ├── index.html
 │
 └── README.md
@@ -82,69 +84,68 @@ Skill-over-degree/
 
 ### 🌤️ Hero Section
 
-A powerful headline, call-to-action buttons and four animated statistics about employer preferences, job readiness, salary difference and freelancer satisfaction.
+A bold introduction with a call-to-action, animated figures for target year, renewable energy and smart residents, and live-style cards showing energy grid efficiency and air quality.
 
-### ⚠️ The Problem
+### ⚡ Core Features
 
-Six reasons the degree-centered system is failing:
+Six pillars that define a smart city:
 
-* Outdated syllabus
-* Theory-heavy education
-* No industry connection
-* High cost
-* Lack of jobs
-* Lost creativity
+* Smart Energy Grid
+* Autonomous Transport
+* AI Healthcare
+* Adaptive Infrastructure
+* Citizen Security
+* Zero-Waste Ecosystem
 
-### 🎯 In-Demand Skills
+### 🌱 Our Vision
 
-Eight most wanted skills of 2025:
+Four ideas that make the city a living organism:
 
-* Web Development
-* AI & Machine Learning
-* UI/UX Design
-* Digital Marketing
-* Cybersecurity
-* Mobile App Development
-* Video Editing
-* Data Analytics
+* Living Buildings
+* Neural Network City
+* Sky Gardens
+* Digital Twin
 
-### ⚖️ Degree vs Skill
+### 📊 Statistics
 
-A direct comparison across time, cost, syllabus, experience, job guarantee, career paths and industry readiness.
+Key figures covering IoT sensors deployed, clean energy usage, district zones and carbon emissions.
 
-### 🌟 Success Stories
+### 🗺️ Development Roadmap
 
-Testimonials from a full-stack developer, a brand designer and an agency CEO who succeeded without a traditional degree.
+A five-phase plan from 2025 to 2050:
 
-### 🗺️ Roadmap
+1. Foundation & Digital Twin
+2. Smart Grid & Autonomous Transport
+3. Living Buildings & Sky Gardens
+4. AI Governance & Citizen AI
+5. Full Integration & Global Model
 
-A six-step, 12-month plan:
+### 🖼️ Concept Gallery
 
-1. Choose a skill
-2. Learn the foundation
-3. Build projects
-4. Start freelancing
-5. Build a network
-6. Scale up
+Concept visuals covering architecture, green spaces, transport, aerial view and the central AI core.
 
-### 📧 Call to Action
+### 💬 What Leaders Say
 
-An email subscription section offering free resource guides, weekly tips and community access.
+Opinions from a research director, a sustainable cities advisor and a smart cities architect.
+
+### 📝 Get In Touch
+
+A contact form with name, email, phone, role selection and message, along with headquarters, email and phone details.
 
 ---
 
 ## 🎯 Project Objective
 
-The main goal of this project was to practice frontend web development while building a visually striking, well-organized website with a strong message about skill-based growth.
+The main goal of this project was to practice frontend web development while designing a modern, visually impressive concept website with a futuristic theme.
 
 Through this project, I practiced:
 
 * Responsive layout design
 * Semantic HTML structure
-* CSS styling, animations and dark theme design
-* Building comparison tables, timelines and sliders
+* CSS styling, gradients, animations and dark theme design
+* Building timelines, card grids and image galleries
 * Interactive components with JavaScript
-* Content organization and storytelling
+* Form design and user feedback messages
 * Git and GitHub
 * GitHub Pages deployment
 
@@ -155,13 +156,13 @@ Through this project, I practiced:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/mahamuda87-wdd/Skill-over-degree.git
+git clone https://github.com/mahamuda87-wdd/Future-Smart-City.git
 ```
 
 ### 2. Open the Project
 
 ```bash
-cd Skill-over-degree
+cd Future-Smart-City
 ```
 
 ### 3. Run the Website
@@ -191,6 +192,12 @@ This project was created as part of my frontend web development learning and pra
 
 ---
 
+## ⚠️ Disclaimer
+
+NeoCity 2050 is a fictional concept project created for learning and design practice. Names, quotes, contact details and statistics shown on the website are for demonstration purposes only.
+
+---
+
 ## 👩‍💻 Author
 
 ### Mahamuda Akter Mitu
@@ -212,7 +219,7 @@ If you like this project, please consider giving it a ⭐ on GitHub.
 ---
 
 <p align="center">
-  🚀 <strong>Skill Over Degree — Learn. Build. Prove.</strong> 🚀
+  🏙️ <strong>Technology That Serves Humanity</strong> 🏙️
 </p>
 
 <p align="center">
